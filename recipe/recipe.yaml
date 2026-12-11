@@ -10,7 +10,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/dsnparse-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/dsnparse-${{ version }}.tar.gz
   sha256: 301a251ef74832dccfb3535650b270749c8c7ef49437847a4cd3ed353b873ff2
 
 build:
